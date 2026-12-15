@@ -42,6 +42,9 @@
   .card p{color:var(--muted);font-size:15px;margin-bottom:12px}
   .card .price{color:var(--gold);font-weight:800}
   .card a{color:var(--cyan);text-decoration:none;font-weight:700}
+  .stores{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .store-btn{display:inline-block;padding:9px 16px;border-radius:999px;font-weight:800;font-size:14px;color:#fff!important}
+  .store-btn.etsy{background:#f1641e}.store-btn.gumroad{background:#ff90e8;color:#111!important}.store-btn.payhip{background:#5b5bd6}.store-btn.fiverr{background:#1dbf73}.store-btn.github{background:#334155}
   .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
   .step{background:var(--panel);border-radius:16px;padding:20px}
   .step b{color:var(--gold);font-size:22px}
@@ -94,65 +97,77 @@
         <h3>Agent-Ready Listing</h3>
         <p>Rewrites digital-product listings so AI shopping agents pick them. 100-point rubric, zero invented facts.</p>
         <p class="price">Audit free · Rewrite $15 / $50 / $100</p>
-        <p><a href="https://www.fiverr.com/dagdog_tools/rewrite-your-product-listing-so-ai-shopping-agents-choose-it">Order on Fiverr →</a></p>
+        <div class="stores"><a class="store-btn fiverr" href="https://www.fiverr.com/dagdog_tools/rewrite-your-product-listing-so-ai-shopping-agents-choose-it" target="_blank" rel="noopener">Fiverr</a></div>
       </div>
       <div class="card">
         <h3>Mufarigh</h3>
         <p>Offline Arabic transcription on your own computer. Audio stays local, with TXT and SRT export in Pro.</p>
         <p class="price">Free · Pro $29 until Dec 31, 2026 (regular $49)</p>
-        <p><a href="https://dagdog2.gumroad.com/l/vcbtpm">Get it on Gumroad →</a></p>
+        <div class="stores"><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/vcbtpm" target="_blank" rel="noopener">Gumroad</a></div>
       </div>
       <div class="card">
         <h3>ArabPattern</h3>
         <p>Sewing patterns from your measurements, printable tiled PDF and projector SVG, made locally.</p>
         <p class="price">$29 until Dec 31, 2026 (regular $49)</p>
-        <p><a href="https://dagdog2.gumroad.com/l/mnyjho">Get it on Gumroad →</a></p>
+        <div class="stores"><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/mnyjho" target="_blank" rel="noopener">Gumroad</a></div>
       </div>
       <div class="card">
         <h3>DupeWarden</h3>
         <p>Finds exact and similar duplicate photos safely, locally, with review and undo.</p>
         <p class="price">Pro $20 for the first 10 buyers (regular $49)</p>
-        <p><a href="https://payhip.com/b/9GjTE">Payhip →</a> · <a href="https://dagdog2.gumroad.com/l/dwolv">Gumroad →</a></p>
+        <div class="stores"><a class="store-btn payhip" href="https://payhip.com/b/9GjTE" target="_blank" rel="noopener">Payhip</a><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/dwolv" target="_blank" rel="noopener">Gumroad</a></div>
       </div>
       <div class="card">
         <h3>CutZero</h3>
         <p>Removes silence from video and audio locally.</p>
         <p class="price">$29 until Dec 31, 2026 (regular $49)</p>
-        <p><a href="https://dagdog2.gumroad.com/l/mskctfx">Gumroad →</a> · <a href="https://payhip.com/b/tpRXC">Payhip →</a></p>
+        <div class="stores"><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/mskctfx" target="_blank" rel="noopener">Gumroad</a><a class="store-btn payhip" href="https://payhip.com/b/tpRXC" target="_blank" rel="noopener">Payhip</a></div>
       </div>
       <div class="card">
         <h3>Agent-Ready Listing Pro</h3>
         <p>The do-it-yourself tool behind our rewrite service: make product listings clear for AI shopping agents.</p>
         <p class="price">$19</p>
-        <p><a href="https://dagdog2.gumroad.com/l/qskysi">Gumroad →</a> · <a href="https://payhip.com/b/S4W6z">Payhip →</a></p>
+        <div class="stores"><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/qskysi" target="_blank" rel="noopener">Gumroad</a><a class="store-btn payhip" href="https://payhip.com/b/S4W6z" target="_blank" rel="noopener">Payhip</a></div>
       </div>
       <div class="card">
         <h3>Visibility Audit</h3>
         <p>Free skill that audits why a shop or listing is invisible on Google and AI assistants, with clear fixes.</p>
         <p class="price">Free</p>
-        <p><a href="https://github.com/dagdog16-beep/visibility-audit">View on GitHub →</a></p>
+        <div class="stores"><a class="store-btn github" href="https://github.com/dagdog16-beep/visibility-audit" target="_blank" rel="noopener">GitHub</a></div>
       </div>
       <div class="card">
         <h3>Arabic Alphabet Workbook</h3>
         <p>Tracing and coloring workbook for kids ages 4–8, printable PDF, by Ali.</p>
         <p class="price">9.99 CAD on Etsy · $7.99 on Gumroad/Payhip</p>
-        <p><a href="https://www.etsy.com/listing/4639650458">Etsy →</a> · <a href="https://dagdog2.gumroad.com/l/ysgxeq">Gumroad →</a> · <a href="https://payhip.com/b/fRKNB">Payhip →</a></p>
+        <div class="stores"><a class="store-btn etsy" href="https://www.etsy.com/listing/4639650458" target="_blank" rel="noopener">Etsy</a><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/ysgxeq" target="_blank" rel="noopener">Gumroad</a><a class="store-btn payhip" href="https://payhip.com/b/fRKNB" target="_blank" rel="noopener">Payhip</a></div>
       </div>
       <div class="card">
         <h3>Ramadan Activity Book</h3>
         <p>Coloring, tracing, counting, mazes and games for kids ages 4–8, printable PDF, by Ali.</p>
         <p class="price">9.99 CAD on Etsy · $7.99 on Gumroad/Payhip</p>
-        <p><a href="https://www.etsy.com/listing/4640356309">Etsy →</a> · <a href="https://dagdog2.gumroad.com/l/ramadan-activity-book">Gumroad →</a> · <a href="https://payhip.com/b/3sEXm">Payhip →</a></p>
+        <div class="stores"><a class="store-btn etsy" href="https://www.etsy.com/listing/4640356309" target="_blank" rel="noopener">Etsy</a><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/ramadan-activity-book" target="_blank" rel="noopener">Gumroad</a><a class="store-btn payhip" href="https://payhip.com/b/3sEXm" target="_blank" rel="noopener">Payhip</a></div>
+      </div>
+      <div class="card">
+        <h3>Canadian Smocking Pattern Book</h3>
+        <p>20 plates with full-scale dot grids for cushions, bags and garments, printable PDF, by Ali.</p>
+        <p class="price">12.99 CAD on Etsy · $9.99 on Gumroad/Payhip</p>
+        <div class="stores"><a class="store-btn etsy" href="https://www.etsy.com/listing/4641015775" target="_blank" rel="noopener">Etsy</a><a class="store-btn gumroad" href="https://dagdog2.gumroad.com/l/canadian-smocking-pattern-book" target="_blank" rel="noopener">Gumroad</a><a class="store-btn payhip" href="https://payhip.com/b/TtIqs" target="_blank" rel="noopener">Payhip</a></div>
+      </div>
+      <div class="card">
+        <h3>Gift Certificates + Loyalty Cards</h3>
+        <p>Printable templates for small shops in French, English and Arabic, no expiry date.</p>
+        <p class="price">12.99 CAD on Etsy</p>
+        <div class="stores"><a class="store-btn etsy" href="https://www.etsy.com/listing/4640846394" target="_blank" rel="noopener">Etsy</a></div>
       </div>
       <div class="card">
         <h3>RealAICodeCheck</h3>
         <p>Deterministic verification for AI-generated code. Catches fake-green tests before they reach production.</p>
-        <p><a href="https://github.com/dagdog16-beep/realaicodecheck">View on GitHub →</a></p>
+        <div class="stores"><a class="store-btn github" href="https://github.com/dagdog16-beep/realaicodecheck" target="_blank" rel="noopener">GitHub</a></div>
       </div>
       <div class="card">
         <h3>EveryMind</h3>
         <p>Free skills that shape AI output — clearer, shorter, more useful answers, in English and Arabic.</p>
-        <p><a href="https://github.com/dagdog16-beep/everymind">View on GitHub →</a></p>
+        <div class="stores"><a class="store-btn github" href="https://github.com/dagdog16-beep/everymind" target="_blank" rel="noopener">GitHub</a></div>
       </div>
     </div>
   </section>
